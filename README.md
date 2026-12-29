@@ -4,7 +4,7 @@
 ---
 
 > [!TIP]
-> 🎉 Próximamente: actualización de Año Nuevo. Para celebrar el nuevo año, actualizaremos este repositorio con mejoras, correcciones y novedades. ¡Atento!
+> 🎉 **Próximamente:** actualización de Año Nuevo. Para celebrar el nuevo año, actualizaremos este repositorio con mejoras, correcciones y novedades. **¡Atento!**
 
 <p align="center"> 
 <img src="https://cdn.stellarwa.xyz/kyUfprPd.jpeg" alt="AlyaBot-MD" style="width: 75%; height: auto; max-width: 100px;">
