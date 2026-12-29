@@ -204,8 +204,5 @@ cd && cd AlyaBot-MD && rm -rf Sessions/Owner && npm start
   <img src="https://contrib.rocks/image?repo=DevZyxlJs/AlyaBot-MD" />
 </a>
 
-### 🫛 Agradecimientos
-[![Zam](https://github.com/AzamiJs.png?size=120)](https://stellarwa.xyz/about)
-
 ### 👒 Propietario
 [![ZyxlJs](https://github.com/DevZyxlJs.png?size=120)](https://stellarwa.xyz/about) 
