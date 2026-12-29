@@ -1,11 +1,6 @@
 > [!NOTE]
 > **Este proyecto está en constante evolución. Estamos comprometidos en ofrecer a nuestra comunidad un Bot increíble. Te invitamos a instalarlo y para estar al tanto de todas las novedades. [¡Únete a nuestro canal oficial!](https://stellarwa.xyz/channel)**
 
----
-
-> [!TIP]
-> 🎉 **Edición 2027:** este repositorio se actualiza con mejoras, correcciones y novedades. **¡Atento!**
-
 <p align="center"> 
 <img src="https://cdn.stellarwa.xyz/kyUfprPd.jpeg" alt="AlyaBot-MD" style="width: 75%; height: auto; max-width: 100px;">
 
